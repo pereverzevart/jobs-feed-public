@@ -4,6 +4,18 @@
     <title>Telegram Jobs Feed 100k+</title>
     <link>https://github.com/pereverzevart/jobs-feed-public</link>
     <description>Вакансии с зарплатой от 100 000 ₽ за последние 3 дня</description>
-    <lastBuildDate>Sun, 06 Dec 2026 17:41:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:32:58 +0000</lastBuildDate>
+    <item>
+      <title>Frontend-разработчик, Москва, от 204 000 ₽</title>
+      <link>https://telegram.me/theypaywell/7222</link>
+      <guid isPermaLink="true">https://telegram.me/theypaywell/7222</guid>
+      <pubDate>Mon, 07 Dec 2026 13:04:02 +0000</pubDate>
+      <category>design</category>
+      <description>Зарплата: от 204 000 до 316 100 ₽
+Формат: офис, Москва
+Задачи: Разрабатывать новые функции и пользовательские интерфейсы; Поддерживать и улучшать существующие frontend-приложения; Создавать переиспользуемые компоненты и развивать UI-kit; Проектировать frontend-архитектуру и отдельные модули; Интегрировать интерфейсы с REST API и backend-сервисами; Верстать адаптивные интерфейсы по макетам Figma; Писать unit-, component- и E2E-тесты; Проводить code review и рефакторинг кодовой базы.
+Требования: Коммерческий опыт frontend-разработки; Уверенное владение React и TypeScript; Понимание JavaScript: асинхронность, promises, event loop; Опыт интеграции с API и обработки ошибок на клиенте; Опыт написания и поддержки тестов; Понимание производительности frontend-приложений; Умение читать чужой код и объяснять технические решения; Готовность самостоятельно разбираться в задачах.
+Контакты: t.me/theypaywell/frontend-developer</description>
+    </item>
   </channel>
 </rss>
